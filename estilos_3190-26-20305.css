@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header_3190-26-20305 {
+    background-color: #1a1a2e;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo_3190-26-20305 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e94560;
+}
+
+.nav_3190-26-20305 a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav_3190-26-20305 a:hover, .nav_3190-26-20305 a.active_3190-26-20305 {
+    color: #e94560;
+    border-bottom: 2px solid #e94560;
+    padding-bottom: 4px;
+}
+
+.main-content_3190-26-20305 {
+    flex: 1;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.hero_3190-26-20305 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero_3190-26-20305 h1 {
+    font-size: 36px;
+    color: #1a1a2e;
+    margin-bottom: 10px;
+}
+
+.promociones_3190-26-20305 {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.tarjeta-promo_3190-26-20305 {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-top: 4px solid #e94560;
+    flex: 1;
+    max-width: 450px;
+}
+
+.tarjeta-promo_3190-26-20305 h3 {
+    color: #e94560;
+    margin-bottom: 10px;
+}
+
+.valores_3190-26-20305 {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.caja-valor_3190-26-20305 {
+    background-color: #1a1a2e;
+    color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.caja-valor_3190-26-20305 h2 {
+    color: #e94560;
+    margin-bottom: 15px;
+}
+
+.caja-valor_3190-26-20305 p {
+    line-height: 1.6;
+}
+
+.footer_3190-26-20305 {
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
+
+.redes_3190-26-20305 {
+    margin-top: 10px;
+}
+
+.redes_3190-26-20305 a {
+    color: #e94560;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.redes_3190-26-20305 a:hover {
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .header_3190-26-20305 {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .nav_3190-26-20305 a {
+        margin: 0 10px;
+    }
+    .promociones_3190-26-20305, .valores_3190-26-20305 {
+        flex-direction: column;
+        align-items: center;
+    }
+    .tarjeta-promo_3190-26-20305, .caja-valor_3190-26-20305 {
+        width: 100%;
+    }
+}
